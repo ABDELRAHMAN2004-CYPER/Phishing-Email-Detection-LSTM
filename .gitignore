@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit local secrets/cache
+.streamlit/secrets.toml
+
+# Large generated data (regenerate with src/prepare_data.py)
+data/raw.csv
+data/cleaned.csv
+data/train.csv
+data/val.csv
+data/test.csv
+
+# Local scratch
+_audit_tmp.py
+_make_ppt.py
+*.log

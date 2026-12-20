@@ -1,0 +1,30 @@
+{
+  "raw_rows": 18650,
+  "after_cleaning": 17085,
+  "duplicates_removed": 1004,
+  "label_distribution": {
+    "0": 10664,
+    "1": 6421
+  },
+  "label_names": {
+    "0": "Safe Email",
+    "1": "Phishing Email"
+  },
+  "split": {
+    "train": 11959,
+    "val": 2563,
+    "test": 2563,
+    "train_label_dist": {
+      "0": 7464,
+      "1": 4495
+    },
+    "val_label_dist": {
+      "0": 1600,
+      "1": 963
+    },
+    "test_label_dist": {
+      "0": 1600,
+      "1": 963
+    }
+  }
+}

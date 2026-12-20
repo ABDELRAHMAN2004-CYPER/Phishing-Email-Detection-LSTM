@@ -1,0 +1,67 @@
+[
+  {
+    "label": "LEGITIMATE",
+    "confidence": 99.33,
+    "phishing_probability": 0.67,
+    "suspicious_terms": [],
+    "cleaned_preview": "subject team meeting tomorrow hi team please find attached the agenda for tomorrow s am meeting let me know if you have any questions thanks sarah",
+    "name": "legit_meeting"
+  },
+  {
+    "label": "PHISHING",
+    "confidence": 99.14,
+    "phishing_probability": 99.14,
+    "suspicious_terms": [
+      "urgent",
+      "verify",
+      "suspended",
+      "click here",
+      "password",
+      "confirm",
+      "account",
+      "login",
+      "credentials",
+      "unusual activity",
+      "immediately",
+      "locked",
+      "verify your"
+    ],
+    "cleaned_preview": "subject urgent your account will be suspended dear customer we detected unusual activity click here to verify your password immediately or your account will be locked confirm your credentials now url",
+    "name": "phish_credential"
+  },
+  {
+    "label": "LEGITIMATE",
+    "confidence": 97.08,
+    "phishing_probability": 2.92,
+    "suspicious_terms": [],
+    "cleaned_preview": "subject invoice for march hello attached is invoice for march services payment is due within days regards billing dept",
+    "name": "legit_invoice"
+  },
+  {
+    "label": "PHISHING",
+    "confidence": 99.1,
+    "phishing_probability": 99.1,
+    "suspicious_terms": [
+      "act now",
+      "confirm",
+      "limited time",
+      "winner",
+      "prize",
+      "bank",
+      "gift card"
+    ],
+    "cleaned_preview": "subject you won a gift card congratulations you are a winner claim your prize now by confirming your bank details limited time offer act now",
+    "name": "phish_prize"
+  },
+  {
+    "label": "LEGITIMATE",
+    "confidence": 66.21,
+    "phishing_probability": 33.79,
+    "suspicious_terms": [
+      "password",
+      "reset"
+    ],
+    "cleaned_preview": "subject password reset requested we received a request to reset your password if this was you use the code if not ignore this message",
+    "name": "ambiguous_security"
+  }
+]
