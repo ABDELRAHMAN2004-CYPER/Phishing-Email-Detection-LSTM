@@ -2,8 +2,17 @@
 
 A binary phishing-email classifier built with a real LSTM neural network (TensorFlow/Keras, CPU).  
 It includes a full pipeline (data prep → training → evaluation) and a Streamlit dashboard for live inference.
+## Project Overview
 
-![Dashboard](assets/dashboard.png)
+<p align="center">
+  <img src="assets/project-overview.jpg" alt="Phishing Email Detection Project Overview" width="850">
+</p>
+
+## Application Dashboard
+
+<p align="center">
+  <img src="assets/dashboard-showcase.png" alt="Phishing Email Detection Dashboard" width="950">
+</p>
 
 ## What this project does
 
